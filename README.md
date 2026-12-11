@@ -12,7 +12,7 @@ Sentinel-2 images taken at different tidal states, comparing four edge detection
 
 ## Files
 - `gee/waterline_extraction.js` : the Google Earth Engine script
-- `figures/` : result images
+- `fig1_tide_compare.png` to `fig7_nov_otsu.png` : result figures
 
 ## How to run
 1. Open the GEE Code Editor (code.earthengine.google.com) with an Earth Engine account.
